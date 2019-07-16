@@ -14,7 +14,9 @@ class AuthenticationManagement extends BaseService
 
     /**
      * AuthenticationManagement constructor.
+     *
      * @param RestClient $client
+     *
      * @throws \SafeCharge\Api\Exception\ConfigurationException
      */
     public function __construct(RestClient $client)
@@ -24,6 +26,7 @@ class AuthenticationManagement extends BaseService
 
     /**
      * @param array $params
+     *
      * @return mixed
      * @throws \SafeCharge\Api\Exception\ConnectionException
      * @throws \SafeCharge\Api\Exception\ResponseException

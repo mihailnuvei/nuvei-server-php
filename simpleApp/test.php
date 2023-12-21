@@ -13,7 +13,7 @@ require __DIR__ . '/../tests/SimpleData.php';
 
 $config = [
     'environment'       => 'test',
-    'sslVerifyPeer'     => true,
+    'sslVerifyPeer'     => false,
     'merchantId'        => 'REMOVED',
     'merchantSiteId'    => 'REMOVED',
     'merchantSecretKey' => 'REMOVED',
